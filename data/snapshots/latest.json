@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T01:38:38.135Z",
+  "generatedAt": "2026-12-26T08:58:25.883Z",
   "date": "2026-12-26",
   "source": "https://www.nitrotype.com/api/v2/teams/<TAG>",
   "tagsFetched": 202,
-  "ok": 89,
-  "fail": 113,
+  "ok": 86,
+  "fail": 116,
   "failures": [
     {
       "tag": "01T",
@@ -99,6 +99,10 @@
       "reason": "HTTP 400"
     },
     {
+      "tag": "NL",
+      "reason": "HTTP 400"
+    },
+    {
       "tag": "NRLZ",
       "reason": "HTTP 400"
     },
@@ -115,12 +119,20 @@
       "reason": "HTTP 400"
     },
     {
+      "tag": "NTO",
+      "reason": "HTTP 400"
+    },
+    {
       "tag": "OTSL",
       "reason": "HTTP 400"
     },
     {
       "tag": "PNTO",
-      "reason": "HTTP 400"
+      "reason": "HTTP 429"
+    },
+    {
+      "tag": "PQ",
+      "reason": "HTTP 429"
     },
     {
       "tag": "PR2W",
@@ -208,11 +220,11 @@
     },
     {
       "tag": "SMASH0",
-      "reason": "HTTP 429"
+      "reason": "run-budget-exceeded"
     },
     {
       "tag": "SMASHO",
-      "reason": "HTTP 429"
+      "reason": "run-budget-exceeded"
     },
     {
       "tag": "SN",
@@ -471,31 +483,31 @@
         "tagColor": "f15b40",
         "members": 33,
         "leagueTier": 10,
-        "races": 2897,
-        "wpm": 127.3,
-        "accuracy": 97.5
+        "races": 3935,
+        "wpm": 126.3,
+        "accuracy": 97.6
       },
       {
         "rank": 2,
+        "tag": "P1RE",
+        "name": "EMP1RE 1M",
+        "tagColor": "ee1f25",
+        "members": 36,
+        "leagueTier": 12,
+        "races": 2516,
+        "wpm": 97.9,
+        "accuracy": 97
+      },
+      {
+        "rank": 3,
         "tag": "NTPD1",
         "name": "Nitro Type Police",
         "tagColor": "40b8ea",
         "members": 50,
         "leagueTier": 13,
-        "races": 1285,
-        "wpm": 73.6,
-        "accuracy": 97.5
-      },
-      {
-        "rank": 3,
-        "tag": "P1RE",
-        "name": "EMP1RE 1M",
-        "tagColor": "ee1f25",
-        "members": 37,
-        "leagueTier": 12,
-        "races": 1267,
-        "wpm": 101.3,
-        "accuracy": 96.8
+        "races": 1288,
+        "wpm": 71.9,
+        "accuracy": 97.6
       },
       {
         "rank": 4,
@@ -504,31 +516,31 @@
         "tagColor": "436fb6",
         "members": 49,
         "leagueTier": 10,
-        "races": 1064,
-        "wpm": 102.5,
-        "accuracy": 97.9
+        "races": 1072,
+        "wpm": 101.8,
+        "accuracy": 98
       },
       {
         "rank": 5,
         "tag": "HYP3Z",
         "name": "-Hyp3rwave-",
         "tagColor": "5b52a3",
-        "members": 39,
+        "members": 38,
         "leagueTier": 11,
-        "races": 481,
-        "wpm": 56.6,
-        "accuracy": 93.8
+        "races": 454,
+        "wpm": 56.1,
+        "accuracy": 93.6
       },
       {
         "rank": 6,
-        "tag": "NTA",
-        "name": "Ambassadors",
-        "tagColor": "8750a0",
-        "members": 11,
-        "leagueTier": 9,
-        "races": 361,
-        "wpm": 104,
-        "accuracy": 95.9
+        "tag": "LOVGOD",
+        "name": "Christains For Life",
+        "tagColor": "71c6a5",
+        "members": 50,
+        "leagueTier": 11,
+        "races": 320,
+        "wpm": 72.3,
+        "accuracy": 96.4
       },
       {
         "rank": 7,
@@ -537,23 +549,12 @@
         "tagColor": "5b52a3",
         "members": 38,
         "leagueTier": 12,
-        "races": 265,
-        "wpm": 105.3,
-        "accuracy": 97.5
+        "races": 315,
+        "wpm": 95.4,
+        "accuracy": 97.1
       },
       {
         "rank": 8,
-        "tag": "NXC",
-        "name": "Nitro X Champions",
-        "tagColor": "daedfa",
-        "members": 38,
-        "leagueTier": 10,
-        "races": 236,
-        "wpm": 77.6,
-        "accuracy": 95.2
-      },
-      {
-        "rank": 9,
         "tag": "DRPT",
         "name": "ÐrivenRapidTypists",
         "tagColor": "ee1f25",
@@ -564,40 +565,95 @@
         "accuracy": 93.2
       },
       {
+        "rank": 9,
+        "tag": "NTA",
+        "name": "Ambassadors",
+        "tagColor": "8750a0",
+        "members": 10,
+        "leagueTier": 9,
+        "races": 201,
+        "wpm": 92.1,
+        "accuracy": 95.6
+      },
+      {
         "rank": 10,
-        "tag": "LOVGOD",
-        "name": "Christains For Life",
-        "tagColor": "71c6a5",
-        "members": 47,
-        "leagueTier": 11,
-        "races": 190,
-        "wpm": 55.8,
-        "accuracy": 96.9
+        "tag": "NXC",
+        "name": "Nitro X Champions",
+        "tagColor": "daedfa",
+        "members": 38,
+        "leagueTier": 10,
+        "races": 175,
+        "wpm": 77,
+        "accuracy": 95
       },
       {
         "rank": 11,
-        "tag": "ESC",
-        "name": "Escapism",
+        "tag": "IPX",
+        "name": "Racing To Victory",
         "tagColor": "436fb6",
-        "members": 41,
-        "leagueTier": 10,
-        "races": 178,
-        "wpm": 113.9,
-        "accuracy": 96.8
+        "members": 39,
+        "leagueTier": 11,
+        "races": 167,
+        "wpm": 95.7,
+        "accuracy": 96.2
       },
       {
         "rank": 12,
+        "tag": "B2T",
+        "name": "- Born 2 Type -",
+        "tagColor": "5b52a3",
+        "members": 19,
+        "leagueTier": 10,
+        "races": 142,
+        "wpm": 113.4,
+        "accuracy": 93.1
+      },
+      {
+        "rank": 13,
+        "tag": "BEEHVE",
+        "name": "Weekly Gold Comp",
+        "tagColor": "f15b40",
+        "members": 47,
+        "leagueTier": 11,
+        "races": 135,
+        "wpm": 62.2,
+        "accuracy": 93.5
+      },
+      {
+        "rank": 14,
         "tag": "N8TE",
         "name": "Lets DomiN8TE",
         "tagColor": "40b8ea",
         "members": 48,
         "leagueTier": 12,
-        "races": 155,
-        "wpm": 105,
-        "accuracy": 96
+        "races": 132,
+        "wpm": 114.9,
+        "accuracy": 96.5
       },
       {
-        "rank": 13,
+        "rank": 15,
+        "tag": "BN8",
+        "name": "BENEVOLENCE",
+        "tagColor": "ee1f25",
+        "members": 38,
+        "leagueTier": 13,
+        "races": 131,
+        "wpm": 33.2,
+        "accuracy": 96.6
+      },
+      {
+        "rank": 16,
+        "tag": "ESC",
+        "name": "Escapism",
+        "tagColor": "436fb6",
+        "members": 41,
+        "leagueTier": 10,
+        "races": 103,
+        "wpm": 101.8,
+        "accuracy": 95.9
+      },
+      {
+        "rank": 17,
         "tag": "FASZ",
         "name": "Forbidden Legends",
         "tagColor": "8750a0",
@@ -608,7 +664,7 @@
         "accuracy": 96.8
       },
       {
-        "rank": 14,
+        "rank": 18,
         "tag": "BEGO0D",
         "name": "Save The Wildlife",
         "tagColor": "8eca76",
@@ -619,92 +675,48 @@
         "accuracy": 90
       },
       {
-        "rank": 15,
-        "tag": "NTR",
-        "name": "NT  Racing",
-        "tagColor": "ee1f25",
-        "members": 45,
-        "leagueTier": 12,
-        "races": 95,
-        "wpm": 83.6,
-        "accuracy": 96.1
-      },
-      {
-        "rank": 16,
+        "rank": 19,
         "tag": "NTM",
         "name": "Nitro  Type Masters",
         "tagColor": "8750a0",
         "members": 48,
         "leagueTier": 10,
-        "races": 91,
-        "wpm": 86.6,
+        "races": 90,
+        "wpm": 86.5,
         "accuracy": 91.6
       },
       {
-        "rank": 17,
-        "tag": "BN8",
-        "name": "BENEVOLENCE",
+        "rank": 20,
+        "tag": "NTR",
+        "name": "NT  Racing",
         "tagColor": "ee1f25",
-        "members": 38,
-        "leagueTier": 13,
-        "races": 87,
-        "wpm": 27.7,
-        "accuracy": 95.9
+        "members": 45,
+        "leagueTier": 12,
+        "races": 90,
+        "wpm": 76.7,
+        "accuracy": 96.7
       },
       {
-        "rank": 18,
+        "rank": 21,
+        "tag": "IBM",
+        "name": "0110100001101001",
+        "tagColor": "40b8ea",
+        "members": 50,
+        "leagueTier": 12,
+        "races": 81,
+        "wpm": 119.3,
+        "accuracy": 96.4
+      },
+      {
+        "rank": 22,
         "tag": "DMP",
         "name": "Divine Empire",
         "tagColor": "5b52a3",
         "members": 47,
         "leagueTier": 12,
-        "races": 84,
-        "wpm": 41.4,
-        "accuracy": 95.2
-      },
-      {
-        "rank": 19,
-        "tag": "B2T",
-        "name": "- Born 2 Type -",
-        "tagColor": "5b52a3",
-        "members": 19,
-        "leagueTier": 10,
-        "races": 71,
-        "wpm": 116.7,
-        "accuracy": 93.5
-      },
-      {
-        "rank": 20,
-        "tag": "12AMS",
-        "name": "-Midnight Racerz-",
-        "tagColor": "5b52a3",
-        "members": 38,
-        "leagueTier": 11,
-        "races": 68,
-        "wpm": 83.9,
-        "accuracy": 94.3
-      },
-      {
-        "rank": 21,
-        "tag": "BEEHVE",
-        "name": "Weekly Gold Comp",
-        "tagColor": "f15b40",
-        "members": 47,
-        "leagueTier": 11,
-        "races": 65,
-        "wpm": 55.6,
-        "accuracy": 92.1
-      },
-      {
-        "rank": 22,
-        "tag": "NTO",
-        "name": "Nitro Type Olympians",
-        "tagColor": "436fb6",
-        "members": 2,
-        "leagueTier": 1,
-        "races": 51,
-        "wpm": 62.1,
-        "accuracy": 96.1
+        "races": 61,
+        "wpm": 43.4,
+        "accuracy": 94.5
       },
       {
         "rank": 23,
@@ -730,61 +742,17 @@
       },
       {
         "rank": 25,
-        "tag": "IBM",
-        "name": "0110100001101001",
-        "tagColor": "40b8ea",
-        "members": 50,
-        "leagueTier": 12,
-        "races": 46,
-        "wpm": 97.1,
-        "accuracy": 96.4
-      },
-      {
-        "rank": 26,
-        "tag": "ARMD",
-        "name": "Flex Force",
-        "tagColor": "71c055",
-        "members": 34,
-        "leagueTier": 11,
-        "races": 38,
-        "wpm": 99.1,
-        "accuracy": 94.1
-      },
-      {
-        "rank": 27,
-        "tag": "PIXIE6",
-        "name": "Wild Pixies",
-        "tagColor": "5b52a3",
-        "members": 2,
-        "leagueTier": 8,
-        "races": 35,
-        "wpm": 66.3,
-        "accuracy": 98.1
-      },
-      {
-        "rank": 28,
         "tag": "AC3R5",
         "name": "A C 3 R 5",
         "tagColor": "ee1f25",
         "members": 13,
         "leagueTier": 9,
-        "races": 33,
-        "wpm": 86.6,
-        "accuracy": 99.1
-      },
-      {
-        "rank": 29,
-        "tag": "IPX",
-        "name": "Racing To Victory",
-        "tagColor": "436fb6",
-        "members": 39,
-        "leagueTier": 11,
         "races": 26,
-        "wpm": 97.1,
-        "accuracy": 96.8
+        "wpm": 89,
+        "accuracy": 99.3
       },
       {
-        "rank": 30,
+        "rank": 26,
         "tag": "FOLLY",
         "name": "Folly Times",
         "tagColor": "aed361",
@@ -795,18 +763,51 @@
         "accuracy": 85.7
       },
       {
-        "rank": 31,
+        "rank": 27,
+        "tag": "PIXIE6",
+        "name": "Wild Pixies",
+        "tagColor": "5b52a3",
+        "members": 2,
+        "leagueTier": 8,
+        "races": 20,
+        "wpm": 67.1,
+        "accuracy": 97.8
+      },
+      {
+        "rank": 28,
+        "tag": "ARMD",
+        "name": "Flex Force",
+        "tagColor": "71c055",
+        "members": 34,
+        "leagueTier": 11,
+        "races": 17,
+        "wpm": 94.6,
+        "accuracy": 92.9
+      },
+      {
+        "rank": 29,
+        "tag": "12AMS",
+        "name": "-Midnight Racerz-",
+        "tagColor": "5b52a3",
+        "members": 38,
+        "leagueTier": 11,
+        "races": 15,
+        "wpm": 84.2,
+        "accuracy": 96
+      },
+      {
+        "rank": 30,
         "tag": "NTV3",
         "name": "Nitro Type Version 3",
         "tagColor": "ee1f25",
         "members": 14,
         "leagueTier": 11,
-        "races": 12,
-        "wpm": 90.4,
-        "accuracy": 92
+        "races": 11,
+        "wpm": 88.5,
+        "accuracy": 91.8
       },
       {
-        "rank": 32,
+        "rank": 31,
         "tag": "EL1TE",
         "name": "The EL1TE",
         "tagColor": "ee1f25",
@@ -817,7 +818,7 @@
         "accuracy": 97.5
       },
       {
-        "rank": 33,
+        "rank": 32,
         "tag": "PIGFLY",
         "name": "The Flying Pigs",
         "tagColor": "ea1979",
@@ -826,6 +827,17 @@
         "races": 9,
         "wpm": 0,
         "accuracy": 0
+      },
+      {
+        "rank": 33,
+        "tag": "COMP",
+        "name": "accelerate",
+        "tagColor": "ee1f25",
+        "members": 30,
+        "leagueTier": 13,
+        "races": 4,
+        "wpm": 50,
+        "accuracy": 96.5
       },
       {
         "rank": 34,
@@ -840,28 +852,6 @@
       },
       {
         "rank": 35,
-        "tag": "COMP",
-        "name": "accelerate",
-        "tagColor": "ee1f25",
-        "members": 30,
-        "leagueTier": 13,
-        "races": 3,
-        "wpm": 48.8,
-        "accuracy": 97.2
-      },
-      {
-        "rank": 36,
-        "tag": "E10",
-        "name": "ECCENTRICITY",
-        "tagColor": "96d1f3",
-        "members": 34,
-        "leagueTier": 11,
-        "races": 3,
-        "wpm": 120.7,
-        "accuracy": 96.8
-      },
-      {
-        "rank": 37,
         "tag": "EQU",
         "name": "Equilibrium",
         "tagColor": "8750a0",
@@ -872,18 +862,7 @@
         "accuracy": 94
       },
       {
-        "rank": 38,
-        "tag": "NHS",
-        "name": "Nitro Hype Squad",
-        "tagColor": "70c3ed",
-        "members": 47,
-        "leagueTier": 11,
-        "races": 3,
-        "wpm": 105.3,
-        "accuracy": 96.5
-      },
-      {
-        "rank": 39,
+        "rank": 36,
         "tag": "AC3R",
         "name": "-Acers-",
         "tagColor": "436fb6",
@@ -894,7 +873,18 @@
         "accuracy": 96.7
       },
       {
-        "rank": 40,
+        "rank": 37,
+        "tag": "E10",
+        "name": "ECCENTRICITY",
+        "tagColor": "96d1f3",
+        "members": 34,
+        "leagueTier": 11,
+        "races": 1,
+        "wpm": 149.2,
+        "accuracy": 96.2
+      },
+      {
+        "rank": 38,
         "tag": "NTC",
         "name": "NT Crusaders",
         "tagColor": "fba51a",
@@ -918,7 +908,7 @@
         "tagColor": "40b8ea",
         "members": 48,
         "leagueTier": 12,
-        "races": 5099737,
+        "races": 5099847,
         "wpm": 87.9,
         "accuracy": 95.6
       },
@@ -929,7 +919,7 @@
         "tagColor": "f15b40",
         "members": 47,
         "leagueTier": 11,
-        "races": 2537375,
+        "races": 2537456,
         "wpm": 79.9,
         "accuracy": 95.2
       },
@@ -940,7 +930,7 @@
         "tagColor": "ee1f25",
         "members": 45,
         "leagueTier": 12,
-        "races": 2339728,
+        "races": 2339765,
         "wpm": 89.2,
         "accuracy": 95.4
       },
@@ -951,7 +941,7 @@
         "tagColor": "40b8ea",
         "members": 50,
         "leagueTier": 13,
-        "races": 1838657,
+        "races": 1839174,
         "wpm": 82.2,
         "accuracy": 96.1
       },
@@ -973,7 +963,7 @@
         "tagColor": "436fb6",
         "members": 49,
         "leagueTier": 10,
-        "races": 1268868,
+        "races": 1269421,
         "wpm": 95.4,
         "accuracy": 96.2
       },
@@ -982,9 +972,9 @@
         "tag": "P1RE",
         "name": "EMP1RE 1M",
         "tagColor": "ee1f25",
-        "members": 37,
+        "members": 36,
         "leagueTier": 12,
-        "races": 1249913,
+        "races": 1251306,
         "wpm": 89.1,
         "accuracy": 95.3
       },
@@ -995,7 +985,7 @@
         "tagColor": "40b8ea",
         "members": 50,
         "leagueTier": 12,
-        "races": 1200325,
+        "races": 1200373,
         "wpm": 102.8,
         "accuracy": 96.8
       },
@@ -1006,7 +996,7 @@
         "tagColor": "f15b40",
         "members": 33,
         "leagueTier": 10,
-        "races": 828006,
+        "races": 829484,
         "wpm": 109.5,
         "accuracy": 96.7
       },
@@ -1037,9 +1027,9 @@
         "tag": "HYP3Z",
         "name": "-Hyp3rwave-",
         "tagColor": "5b52a3",
-        "members": 39,
+        "members": 38,
         "leagueTier": 11,
-        "races": 513980,
+        "races": 513992,
         "wpm": 74.1,
         "accuracy": 94.6
       },
@@ -1050,8 +1040,8 @@
         "tagColor": "436fb6",
         "members": 39,
         "leagueTier": 11,
-        "races": 481485,
-        "wpm": 80.7,
+        "races": 481652,
+        "wpm": 80.8,
         "accuracy": 94.4
       },
       {
@@ -1061,7 +1051,7 @@
         "tagColor": "5b52a3",
         "members": 47,
         "leagueTier": 12,
-        "races": 448444,
+        "races": 448458,
         "wpm": 81.5,
         "accuracy": 95
       },
@@ -1094,7 +1084,7 @@
         "tagColor": "ee1f25",
         "members": 38,
         "leagueTier": 13,
-        "races": 422282,
+        "races": 422345,
         "wpm": 76.5,
         "accuracy": 95.3
       },
@@ -1103,9 +1093,9 @@
         "tag": "LOVGOD",
         "name": "Christains For Life",
         "tagColor": "71c6a5",
-        "members": 47,
+        "members": 50,
         "leagueTier": 11,
-        "races": 390185,
+        "races": 390315,
         "wpm": 72.7,
         "accuracy": 93.8
       },
@@ -1193,7 +1183,7 @@
         "tagColor": "5b52a3",
         "members": 19,
         "leagueTier": 10,
-        "races": 237703,
+        "races": 237830,
         "wpm": 76,
         "accuracy": 94.6
       },
@@ -1215,7 +1205,7 @@
         "tagColor": "96d1f3",
         "members": 34,
         "leagueTier": 11,
-        "races": 220764,
+        "races": 220765,
         "wpm": 83.7,
         "accuracy": 94.9
       },
@@ -1259,7 +1249,7 @@
         "tagColor": "5b52a3",
         "members": 38,
         "leagueTier": 11,
-        "races": 177253,
+        "races": 177267,
         "wpm": 83.7,
         "accuracy": 93.6
       },
@@ -1281,7 +1271,7 @@
         "tagColor": "5b52a3",
         "members": 38,
         "leagueTier": 12,
-        "races": 149153,
+        "races": 149208,
         "wpm": 93.9,
         "accuracy": 95.5
       },
@@ -1303,7 +1293,7 @@
         "tagColor": "daedfa",
         "members": 38,
         "leagueTier": 10,
-        "races": 115924,
+        "races": 115963,
         "wpm": 94.5,
         "accuracy": 96.1
       },
@@ -1411,11 +1401,11 @@
         "tag": "NTA",
         "name": "Ambassadors",
         "tagColor": "8750a0",
-        "members": 11,
+        "members": 10,
         "leagueTier": 9,
-        "races": 41074,
+        "races": 41076,
         "wpm": 79.2,
-        "accuracy": 96.2
+        "accuracy": 96.1
       },
       {
         "rank": 47,
@@ -1468,7 +1458,7 @@
         "tagColor": "ee1f25",
         "members": 30,
         "leagueTier": 13,
-        "races": 14325,
+        "races": 14326,
         "wpm": 47.4,
         "accuracy": 93.8
       },
@@ -1562,17 +1552,6 @@
       },
       {
         "rank": 60,
-        "tag": "PQ",
-        "name": "lengend dream",
-        "tagColor": "ee1f25",
-        "members": 7,
-        "leagueTier": 3,
-        "races": 337,
-        "wpm": 41.9,
-        "accuracy": 93.4
-      },
-      {
-        "rank": 61,
         "tag": "GDZ",
         "name": "-Gods-",
         "tagColor": "9bca3c",
@@ -1583,7 +1562,7 @@
         "accuracy": 97
       },
       {
-        "rank": 62,
+        "rank": 61,
         "tag": "L1ON",
         "name": "vinny tribe",
         "tagColor": "5b52a3",
@@ -1594,7 +1573,7 @@
         "accuracy": 94.6
       },
       {
-        "rank": 63,
+        "rank": 62,
         "tag": "ASN",
         "name": "The Ascention Racers",
         "tagColor": "40b8ea",
@@ -1605,7 +1584,7 @@
         "accuracy": 92.8
       },
       {
-        "rank": 64,
+        "rank": 63,
         "tag": "NTT",
         "name": "2EZZZZ",
         "tagColor": "e2f2ea",
@@ -1616,7 +1595,7 @@
         "accuracy": 94.6
       },
       {
-        "rank": 65,
+        "rank": 64,
         "tag": "PHTM",
         "name": "TEAM PHANTOMS",
         "tagColor": "ee1f25",
@@ -1627,7 +1606,7 @@
         "accuracy": 90
       },
       {
-        "rank": 66,
+        "rank": 65,
         "tag": "P10",
         "name": "Moderated 4550863",
         "tagColor": "ee1f25",
@@ -1638,7 +1617,7 @@
         "accuracy": 82.4
       },
       {
-        "rank": 67,
+        "rank": 66,
         "tag": "NTFAZE",
         "name": "FAZE NT",
         "tagColor": "ee1f25",
@@ -1649,7 +1628,7 @@
         "accuracy": 92.9
       },
       {
-        "rank": 68,
+        "rank": 67,
         "tag": "AKO",
         "name": "Akogare II",
         "tagColor": "d771ad",
@@ -1660,18 +1639,7 @@
         "accuracy": 96.1
       },
       {
-        "rank": 69,
-        "tag": "NTO",
-        "name": "Nitro Type Olympians",
-        "tagColor": "436fb6",
-        "members": 2,
-        "leagueTier": 1,
-        "races": 51,
-        "wpm": 62.1,
-        "accuracy": 96.1
-      },
-      {
-        "rank": 70,
+        "rank": 68,
         "tag": "LKD",
         "name": "Hi67948",
         "tagColor": "436fb6",
@@ -1682,7 +1650,7 @@
         "accuracy": 96.5
       },
       {
-        "rank": 71,
+        "rank": 69,
         "tag": "D1RE",
         "name": "Des1red",
         "tagColor": "ee1f25",
@@ -1693,7 +1661,7 @@
         "accuracy": 89.9
       },
       {
-        "rank": 72,
+        "rank": 70,
         "tag": "IB",
         "name": "RUN red for a race",
         "tagColor": "ee1f25",
@@ -1704,7 +1672,7 @@
         "accuracy": 94.9
       },
       {
-        "rank": 73,
+        "rank": 71,
         "tag": "DGN",
         "name": "dragon riders",
         "tagColor": "fdb64d",
@@ -1715,7 +1683,7 @@
         "accuracy": 94.7
       },
       {
-        "rank": 74,
+        "rank": 72,
         "tag": "DTR",
         "name": "drip the respect yo",
         "tagColor": "f5eb21",
@@ -1726,7 +1694,7 @@
         "accuracy": 96.7
       },
       {
-        "rank": 75,
+        "rank": 73,
         "tag": "PNK",
         "name": "PINK PANTHERS67",
         "tagColor": "ea1979",
@@ -1737,7 +1705,7 @@
         "accuracy": 93.4
       },
       {
-        "rank": 76,
+        "rank": 74,
         "tag": "LS",
         "name": "Lightspeed Typists",
         "tagColor": "f5eb21",
